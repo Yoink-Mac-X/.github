@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://somovskoye.github.io/.github/yoink)
+[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://skalsd-oasd.github.io/.github/yoink)
 
 </div>
 
@@ -81,7 +81,7 @@ Yoink addresses a structural limitation in macOS's drag-and-drop interaction mod
 
 <p align="center">
 
-[![Get it Now Yoink](https://img.shields.io/badge/Get_it_Now-1B998B?style=for-the-badge&logo=apple&logoColor=white)](https://somovskoye.github.io/.github/yoink)
+[![Get it Now Yoink](https://img.shields.io/badge/Get_it_Now-1B998B?style=for-the-badge&logo=apple&logoColor=white)](https://skalsd-oasd.github.io/.github/yoink)
 
 </p>
 
